@@ -1,0 +1,267 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy | Petoku</title>
+  <meta name="description" content="How the Petoku website handles information: what it collects, which companies are involved, and how to contact us about your privacy." />
+  <link rel="canonical" href="https://www.petoku.com/privacy.html" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Petoku" />
+  <meta property="og:title" content="Privacy Policy | Petoku" />
+  <meta property="og:description" content="How the Petoku website handles information: what it collects, which companies are involved, and how to contact us about your privacy." />
+  <meta property="og:url" content="https://www.petoku.com/privacy.html" />
+  <meta property="og:image" content="https://www.petoku.com/assets/petoku-og.jpg" />
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="192x192" href="brand_assets/favicon-192.png" />
+  <link rel="icon" type="image/png" sizes="512x512" href="brand_assets/favicon-512.png" />
+  <link rel="apple-touch-icon" href="brand_assets/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300;1,9..40,400&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            blue: {
+              primary: '#86b2c5',
+              dark:    '#3d809b',
+              deeper:  '#2e6a82',
+              light:   '#c4dce8',
+              pale:    '#e8f1f5',
+            },
+            cream: '#f8f6f3',
+            ink:   '#111111',
+          },
+          fontFamily: {
+            display: ['"DM Serif Display"', 'Georgia', 'serif'],
+            body:    ['"DM Sans"', 'system-ui', 'sans-serif'],
+          },
+          letterSpacing: {
+            tightest: '-0.04em',
+            tighter:  '-0.03em',
+            wide:     '0.08em',
+            widest:   '0.14em',
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { background-color: #f8f6f3; font-family: 'DM Sans', system-ui, sans-serif; color: #111111; }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.revealed { opacity: 1; transform: translateY(0); }
+    .reveal.delay-1 { transition-delay: 0.12s; }
+    .reveal.delay-2 { transition-delay: 0.24s; }
+    .reveal.delay-3 { transition-delay: 0.38s; }
+
+    .nav-link {
+      font-family: 'DM Sans', sans-serif; font-weight: 500; font-size: 0.9375rem;
+      color: #111; text-decoration: none; padding: 6px 0; position: relative;
+    }
+    .nav-link::after {
+      content: ''; display: block; height: 2px; background: #86b2c5;
+      transform: scaleX(0); transform-origin: left;
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .nav-link:hover { color: #3d809b; }
+    .nav-link:hover::after { transform: scaleX(1); }
+    .nav-link.active-page { color: #3d809b; }
+    .nav-link.active-page::after { transform: scaleX(1); }
+    .nav-link:focus-visible { outline: 2px solid #86b2c5; outline-offset: 4px; border-radius: 2px; }
+
+    .btn-primary {
+      background-color: #3d809b; color: #fff;
+      padding: 14px 32px; border-radius: 100px;
+      font-family: 'DM Sans', sans-serif; font-weight: 600; font-size: 0.9375rem;
+      letter-spacing: 0.01em; border: none; cursor: pointer; display: inline-block;
+      box-shadow: 0 4px 16px rgba(61,128,155,0.3), 0 1px 4px rgba(61,128,155,0.2);
+      transition: background-color 0.2s ease, transform 0.2s cubic-bezier(0.34,1.56,0.64,1), box-shadow 0.2s ease;
+      text-decoration: none;
+    }
+    .btn-primary:hover  { background-color: #2e6a82; transform: scale(1.04) translateY(-1px); box-shadow: 0 8px 28px rgba(61,128,155,0.38); }
+    .btn-primary:active { transform: scale(0.97); box-shadow: 0 2px 8px rgba(61,128,155,0.2); }
+    .btn-primary:focus-visible { outline: 3px solid #86b2c5; outline-offset: 3px; }
+
+    .section-label {
+      font-family: 'DM Sans', sans-serif; font-weight: 600;
+      font-size: 0.6875rem; letter-spacing: 0.16em; text-transform: uppercase; color: #86b2c5;
+    }
+
+    /* FAQ */
+    .faq-filter-btn {
+      font-family: 'DM Sans', sans-serif; font-size: 0.8125rem; font-weight: 600;
+      letter-spacing: 0.04em; padding: 8px 18px; border-radius: 100px; border: 1.5px solid rgba(134,178,197,0.35);
+      background: transparent; color: #3d809b; cursor: pointer;
+      transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.15s cubic-bezier(0.34,1.56,0.64,1);
+    }
+    .faq-filter-btn:hover { background: #e8f1f5; border-color: #86b2c5; }
+    .faq-filter-btn.active { background: #3d809b; color: #fff; border-color: #3d809b; }
+    .faq-filter-btn:focus-visible { outline: 2px solid #86b2c5; outline-offset: 3px; }
+
+    .faq-item {
+      border-bottom: 1.5px solid rgba(134,178,197,0.25);
+      transition: background 0.2s ease;
+    }
+    .faq-item.hidden-faq { display: none; }
+
+    .faq-question {
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+      width: 100%; padding: 24px 0; background: transparent; border: none; cursor: pointer;
+      text-align: left;
+    }
+    .faq-question-text {
+      font-family: 'DM Sans', sans-serif; font-weight: 500; font-size: 1rem; color: #111; line-height: 1.5;
+      transition: color 0.2s ease;
+    }
+    .faq-item.open .faq-question-text { color: #3d809b; }
+    .faq-chevron {
+      flex-shrink: 0; width: 28px; height: 28px; border-radius: 50%;
+      border: 1.5px solid rgba(134,178,197,0.35);
+      display: flex; align-items: center; justify-content: center;
+      transition: background 0.25s ease, border-color 0.25s ease, transform 0.3s cubic-bezier(0.22,1,0.36,1);
+    }
+    .faq-item.open .faq-chevron {
+      background: #3d809b; border-color: #3d809b; transform: rotate(45deg);
+    }
+    .faq-item.open .faq-chevron svg line { stroke: #fff; }
+
+    .faq-answer {
+      max-height: 0; overflow: hidden;
+      transition: max-height 0.4s cubic-bezier(0.22,1,0.36,1);
+    }
+    .faq-answer-inner {
+      font-family: 'DM Sans', sans-serif; font-size: 0.9375rem; color: #555; line-height: 1.75;
+      padding-bottom: 24px; max-width: 680px;
+    }
+    .faq-answer-inner strong { color: #3d809b; font-weight: 600; }
+    .faq-item.open .faq-answer { max-height: 800px; }
+
+    footer { background: #111111; color: rgba(255,255,255,0.65); }
+    footer a { color: rgba(255,255,255,0.5); text-decoration: none; transition: color 0.18s ease; }
+    footer a:hover { color: #86b2c5; }
+    footer a:focus-visible { outline: 2px solid #86b2c5; outline-offset: 3px; border-radius: 2px; }
+  
+    /* product page */
+    .pp-callout { background:#fff; border-left:4px solid #3d809b; border-radius:14px; padding:20px 24px; font-size:1rem; line-height:1.7; color:#111; box-shadow:0 1px 2px rgba(61,128,155,.08), 0 12px 32px -16px rgba(61,128,155,.28); }
+    .pp-callout a, .pp-link { color:#3d809b; font-weight:600; text-underline-offset:3px; }
+    .pp-callout a:hover, .pp-link:hover { color:#2e6a82; }
+    .pp-callout a:focus-visible, .pp-link:focus-visible { outline:3px solid #86b2c5; outline-offset:3px; border-radius:4px; }
+    .pp-h2 { font-family:'DM Serif Display',Georgia,serif; letter-spacing:-0.03em; line-height:1.1; color:#111; font-size:clamp(1.9rem,3.6vw,2.6rem); margin:0 0 1.25rem; }
+    .pp-glance { display:grid; grid-template-columns:.9fr 1.1fr; gap:3.5rem; align-items:center; }
+    .pp-jar { position:relative; border-radius:28px; background:radial-gradient(circle at 50% 40%, #fff 0%, #e8f1f5 70%); padding:2rem; box-shadow:0 1px 2px rgba(61,128,155,.1), 0 28px 60px -24px rgba(61,128,155,.35); }
+    .pp-jar img { width:100%; height:auto; display:block; }
+    .pp-specs { margin:0; display:grid; grid-template-columns:10.5rem 1fr; border-top:1.5px solid rgba(134,178,197,.5); }
+    .pp-specs dt, .pp-specs dd { margin:0; padding:.85rem 0; border-bottom:1px solid rgba(134,178,197,.3); font-size:.98rem; line-height:1.55; }
+    .pp-specs dt { font-weight:600; color:#3d809b; padding-right:1rem; }
+    .pp-table { width:100%; border-collapse:collapse; background:#fff; border-radius:16px; overflow:hidden; box-shadow:0 1px 2px rgba(61,128,155,.08), 0 14px 34px -18px rgba(61,128,155,.3); font-size:.98rem; }
+    .pp-table th { background:#3d809b; color:#fff; text-align:left; font-weight:600; font-size:.78rem; letter-spacing:.1em; text-transform:uppercase; padding:.85rem 1.1rem; }
+    .pp-table td { padding:.9rem 1.1rem; border-top:1px solid rgba(134,178,197,.3); line-height:1.5; vertical-align:top; }
+    .pp-note { font-size:.85rem; color:#666; line-height:1.6; margin-top:.9rem; max-width:46rem; }
+    .pp-steps { list-style:none; margin:0; padding:0; counter-reset:s; }
+    .pp-steps li { counter-increment:s; position:relative; padding:0 0 1.4rem 3.4rem; line-height:1.7; color:#111; }
+    .pp-steps li::before { content:counter(s); position:absolute; left:0; top:0; width:2.3rem; height:2.3rem; border-radius:50%; background:#3d809b; color:#fff; display:grid; place-items:center; font-family:'DM Serif Display',Georgia,serif; font-size:1.15rem; box-shadow:0 4px 12px rgba(61,128,155,.3); }
+    .pp-steps strong { display:block; font-family:'DM Serif Display',Georgia,serif; font-weight:400; font-size:1.25rem; color:#3d809b; }
+    .pp-card { background:#fff; border-radius:18px; padding:1.75rem 2rem; box-shadow:0 1px 2px rgba(61,128,155,.08), 0 18px 40px -22px rgba(61,128,155,.3); border-top:4px solid #86b2c5; }
+    .pp-card ul { margin:0; padding-left:1.25rem; list-style:disc; line-height:1.8; color:#111; }
+    .pp-card li::marker { color:#3d809b; }
+    .pp-qa { border-top:1.5px solid rgba(134,178,197,.4); }
+    .pp-qa div { padding:1.35rem 0; border-bottom:1px solid rgba(134,178,197,.3); }
+    .pp-qa h3 { font-family:'DM Serif Display',Georgia,serif; font-weight:400; font-size:1.35rem; color:#3d809b; margin:0 0 .4rem; }
+    .pp-qa p { margin:0; line-height:1.75; color:#111; max-width:46rem; }
+    .where-to-buy-note { margin-top:2rem; padding-top:1.25rem; border-top:1px solid rgba(255,255,255,.08); font-size:.78rem; line-height:1.7; color:rgba(255,255,255,.42); }
+    .where-to-buy-note a { color:rgba(255,255,255,.7); text-underline-offset:3px; }
+    .where-to-buy-note a:hover { color:#fff; }
+    @media (max-width:860px){ .pp-glance { grid-template-columns:1fr; gap:2rem; } .pp-specs { grid-template-columns:8rem 1fr; } .pp-scroll { overflow-x:auto; } .pp-table { min-width:520px; } }
+    
+    .legal h2 { font-family:'DM Serif Display',Georgia,serif; letter-spacing:-0.03em; line-height:1.1; color:#111; font-size:clamp(1.5rem,2.6vw,2rem); margin:2.75rem 0 .9rem; }
+    .legal p, .legal li { line-height:1.8; color:#222; font-size:1.02rem; }
+    .legal p { margin:0 0 1rem; }
+    .legal ul { margin:0 0 1rem; padding-left:1.4rem; list-style:disc; }
+    .legal li { margin-bottom:.45rem; }
+    .legal li::marker { color:#3d809b; }
+    .legal a { color:#3d809b; font-weight:600; text-underline-offset:3px; }
+    .legal a:hover { color:#2e6a82; }
+    .legal a:focus-visible { outline:3px solid #86b2c5; outline-offset:3px; border-radius:4px; }
+    </style>
+</head>
+
+<body class="relative z-0">
+  <!-- NAV -->
+  <header id="navbar" class="fixed top-0 inset-x-0 z-50 transition-all duration-300" style="background:rgba(248,246,243,0.85);">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 flex items-center justify-between h-16">
+      <a href="index.html" class="flex-shrink-0">
+        <img src="brand_assets/LOGO.png" alt="Petoku" class="h-8 md:h-9 w-auto" />
+      </a>
+      <nav class="hidden md:flex items-center gap-8">
+        <a href="https://www.amazon.com/dp/B0F12D9ZTQ" target="_blank" rel="noopener" class="nav-link">Shop</a>
+        <a href="dog-dental-powder.html" class="nav-link">Product</a>
+        <a href="index.html#about" class="nav-link">About</a>
+        <a href="index.html#ingredients" class="nav-link">Ingredients</a>
+        <a href="faq.html" class="nav-link">FAQ</a>
+        <a href="blog.html" class="nav-link">Blog</a>
+      </nav>
+      <a href="https://www.amazon.com/dp/B0F12D9ZTQ" target="_blank" rel="noopener" class="btn-primary text-sm py-2.5 px-6">Shop Now</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="pt-32 pb-10 md:pt-40 md:pb-14 relative overflow-hidden" style="background:#f8f6f3;">
+      <div class="max-w-3xl mx-auto px-6 lg:px-10 relative z-10">
+        <p class="section-label mb-4">Petoku</p>
+        <h1 class="font-display tracking-tighter text-ink mb-3" style="font-size:clamp(2.5rem,5vw,3.75rem); line-height:1.05;">Privacy policy</h1>
+        <p class="font-body text-sm" style="color:#777;">Last updated: December 26, 2026</p>
+      </div>
+    </section>
+    <section class="pb-24 md:pb-32" style="background:#f8f6f3;">
+      <div class="max-w-3xl mx-auto px-6 lg:px-10 legal"><h2>About this website</h2><p>petoku.com tells you about Petoku dog dental powder and sends you on to buy it on Amazon. We do not sell products on this website, and we keep what we collect to a minimum. This page explains what that is.</p><h2>What this website collects</h2><p><strong>No accounts, no checkout, no forms, no cookies and no analytics.</strong> You can browse without giving us anything. We do not collect information about you or your pet through this website.</p><p>Like every website, our hosting provider records technical details when your browser asks for a page, including your IP address, the pages requested, the time and your browser type. We use this only to keep the site running and secure.</p><p>If you email us at <a href="mailto:support@petoku.com">support@petoku.com</a>, we receive your email address and whatever you choose to tell us. We use it only to reply.</p><h2>Other companies involved</h2><p>To show you this website, your browser connects to the following services, which therefore receive your IP address and basic browser details:</p><ul><li><strong>Vercel</strong>, which hosts this website.</li><li><strong>Google Fonts</strong> (fonts.googleapis.com and fonts.gstatic.com), which supplies the typefaces.</li><li><strong>Tailwind CSS</strong> (cdn.tailwindcss.com), which supplies part of the site styling.</li></ul><p>Each of these has its own privacy policy. We do not sell your information and we do not use it for advertising.</p><h2>Amazon</h2><p>The buttons and links on this website open <strong>Amazon.com</strong>. Amazon collects its own information once you arrive on its site, and your order, payment, delivery and returns are covered by Amazon's own policies, not this one.</p><h2>Your choices</h2><p>You can ask us what personal information we hold about you, ask us to correct or delete it, or ask us to stop contacting you. Email <a href="mailto:support@petoku.com">support@petoku.com</a>. Depending on where you live (for example California, the European Economic Area or the United Kingdom), you may have additional rights, and you can use the same email address to exercise them.</p><h2>Children</h2><p>This website is intended for adults and is not directed to children. We do not knowingly collect information from children.</p><h2>Changes to this policy</h2><p>If we change how this website handles information, we will update this page and the date at the top.</p><h2>Contact</h2><p>Petoku<br>Email: <a href="mailto:support@petoku.com">support@petoku.com</a></p></div>
+    </section>
+  </main>
+  <footer style="position:relative; overflow:hidden;">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 py-12 relative z-10">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
+        <div>
+          <img src="brand_assets/LOGO.png" alt="Petoku" class="h-8 w-auto mb-3" style="filter:brightness(0) invert(1);" />
+          <p class="font-body text-xs" style="color:rgba(255,255,255,0.28); letter-spacing:0.1em; text-transform:uppercase;">Natural Pet Dental Care</p>
+        </div>
+        <nav class="flex flex-wrap gap-x-8 gap-y-3">
+          <a href="https://www.amazon.com/dp/B0F12D9ZTQ" target="_blank" rel="noopener" class="font-body text-sm">Shop</a>
+          <a href="dog-dental-powder.html" class="font-body text-sm">Product</a>
+          <a href="index.html#about" class="font-body text-sm">About</a>
+          <a href="index.html#ingredients" class="font-body text-sm">Ingredients</a>
+          <a href="faq.html" class="font-body text-sm">FAQ</a>
+          <a href="blog.html" class="font-body text-sm">Blog</a>
+          <a href="mailto:support@petoku.com" class="font-body text-sm">Contact</a>
+        </nav>
+      </div>
+      <div class="mt-10 pt-6 flex flex-col md:flex-row items-center justify-between gap-4" style="border-top:1px solid rgba(255,255,255,0.07);">
+        <p class="font-body text-xs" style="color:rgba(255,255,255,0.22);">© 2026 Petoku. All rights reserved.</p>
+        <div class="flex gap-6">
+          <a href="privacy.html" class="font-body text-xs" style="color:rgba(255,255,255,0.22);">Privacy Policy</a>
+          <a href="terms.html" class="font-body text-xs" style="color:rgba(255,255,255,0.22);">Terms of Service</a>
+        </div>
+      </div>
+      <p class="where-to-buy-note">Petoku dog dental powder is sold on Amazon in the United States: <a href="https://www.amazon.com/dp/B0F12D9ZTQ" target="_blank" rel="noopener">Petoku on Amazon</a>. Price and availability are set by Amazon. Questions? Email <a href="mailto:support@petoku.com">support@petoku.com</a>.</p>
+    </div>
+  </footer>
+
+  <script>
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 20) { navbar.style.background = 'rgba(248,246,243,0.94)'; navbar.style.backdropFilter = 'blur(14px)'; navbar.style.webkitBackdropFilter = 'blur(14px)'; navbar.style.boxShadow = '0 1px 0 rgba(134,178,197,0.18), 0 4px 16px rgba(134,178,197,0.08)'; }
+      else { navbar.style.background = 'rgba(248,246,243,0.85)'; navbar.style.backdropFilter = ''; navbar.style.webkitBackdropFilter = ''; navbar.style.boxShadow = 'none'; }
+    }, { passive: true });
+  </script>
+
+</body>
+</html>

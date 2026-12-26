@@ -1,0 +1,25 @@
+# Petoku
+
+> Petoku makes a daily dental powder for dogs: Petoku Advanced Formula Dental Powder, a 70 g health supplement sprinkled once a day onto wet food or kibble. It is sold on Amazon in the United States. This website is an information site and does not sell products directly.
+
+Key facts:
+- 70 g (2.46 oz) container with a measuring scoop, chicken liver flavor, 12 naturally-derived ingredients, no sodium hexametaphosphate (SHMP).
+- Dose by dog weight: 1 scoop under 25 lb, 2 scoops for 26 to 50 lb, 3 scoops for 51 lb and up, once daily on food.
+- Not for puppies under 12 months. Ask your veterinarian first for pregnant or nursing dogs, or dogs with liver, thyroid or kidney disease, a chicken allergy, or on blood-thinning medication.
+- Does not replace professional dental cleanings from a veterinarian.
+- Price and availability are set by Amazon.
+
+## Product
+- [Product details](https://www.petoku.com/dog-dental-powder.html): contents, dosage by weight, ingredient amounts, cautions, where to buy
+
+## Where to buy
+- [Petoku on Amazon (United States)](https://www.amazon.com/dp/B0F12D9ZTQ)
+
+## Help
+- [FAQ](https://www.petoku.com/faq.html): how much to use, ingredients, safety, wet food or kibble, picky eaters
+- [Contact](mailto:support@petoku.com): support@petoku.com
+
+## Optional
+- [Blog](https://www.petoku.com/blog.html): articles on dog dental health
+- [Privacy policy](https://www.petoku.com/privacy.html)
+- [Terms of service](https://www.petoku.com/terms.html)
